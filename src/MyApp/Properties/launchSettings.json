@@ -1,5 +1,12 @@
 {
   "profiles": {
+    "Website": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5280",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
     "Windows Machine": {
       "commandName": "Project",
       "nativeDebugging": false
