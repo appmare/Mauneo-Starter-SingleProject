@@ -1,7 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net11.0-android</TargetFrameworks>
+		<!-- net11.0 is the website; the other targets are the phone and desktop apps. -->
+		<TargetFrameworks>net11.0;net11.0-android</TargetFrameworks>
 		<TargetFrameworks Condition="!$([MSBuild]::IsOSPlatform('linux'))">$(TargetFrameworks);net11.0-ios;net11.0-maccatalyst</TargetFrameworks>
 		<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net11.0-windows10.0.19041.0</TargetFrameworks>
 
@@ -62,6 +63,19 @@
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+	</ItemGroup>
+
+	<!-- The website: plain net11.0 is an ASP.NET Core app that serves this MAUI app with MauiWeb. -->
+	<ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+		<PackageReference Include="AppMare.MauiWeb" Version="1.0.7" />
+		<!-- Fonts, images and raw files next to the server, where MauiWeb serves them. -->
+		<None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+
+	<!-- Web/ holds the server's start-up code, so only the website compiles it. -->
+	<ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
+		<Compile Remove="Web\**" />
 	</ItemGroup>
 
 </Project>
