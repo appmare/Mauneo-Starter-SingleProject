@@ -28,7 +28,7 @@ Two commits; read the history to see each line.
    ```xml
    <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
      <FrameworkReference Include="Microsoft.AspNetCore.App" />
-     <PackageReference Include="AppMare.MauiWeb" Version="1.0.8" />
+     <PackageReference Include="AppMare.MauiWeb" Version="1.0.9" />
      <None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
    </ItemGroup>
    <ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
@@ -47,6 +47,10 @@ Two commits; read the history to see each line.
    ```
 
 4. **`Properties/launchSettings.json`**: a `Website` profile on port 5280.
+5. **Page addresses and a website navbar** (the "Step 3" commit): `AppMare.MauiWeb.Controls` for every target, a `TabbedPage`
+   that is a navbar on the web, `AddWebSection` for Home `/` and About `/about`, `Seo.Description` per page, and
+   `TitleFormat` in `Web/Program.cs`. Shared code can use MauiWeb's page addresses and `Seo` because the Controls
+   package builds for every MAUI platform; the website-only `AppMare.MauiWeb` stays in the `net11.0` item group.
 
 ## One project or two?
 
