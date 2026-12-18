@@ -68,7 +68,7 @@
 	<!-- The website: plain net11.0 is an ASP.NET Core app that serves this MAUI app with MauiWeb. -->
 	<ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
-		<PackageReference Include="AppMare.MauiWeb" Version="1.0.7" />
+		<PackageReference Include="AppMare.MauiWeb" Version="1.0.8" />
 		<!-- Fonts, images and raw files next to the server, where MauiWeb serves them. -->
 		<None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
 	</ItemGroup>

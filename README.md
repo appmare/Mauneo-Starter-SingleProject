@@ -28,7 +28,7 @@ Two commits; read the history to see each line.
    ```xml
    <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
      <FrameworkReference Include="Microsoft.AspNetCore.App" />
-     <PackageReference Include="AppMare.MauiWeb" Version="1.0.7" />
+     <PackageReference Include="AppMare.MauiWeb" Version="1.0.8" />
      <None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
    </ItemGroup>
    <ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
