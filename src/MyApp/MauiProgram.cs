@@ -1,11 +1,11 @@
-using MauiWeb.Navigation;
+using Mauneo.Navigation;
 using Microsoft.Extensions.Logging;
 
 namespace MyApp;
 
 public static class MauiProgram
 {
-	// The phone and desktop apps call CreateMauiApp() as before. The website passes UseMauiWeb() through the hook.
+	// The phone and desktop apps call CreateMauiApp() as before. The website passes UseMauneo() through the hook.
 	public static MauiApp CreateMauiApp(Action<MauiAppBuilder>? platform = null)
 	{
 		var builder = MauiApp.CreateBuilder();

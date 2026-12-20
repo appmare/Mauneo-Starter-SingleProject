@@ -63,15 +63,15 @@
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<!-- Page addresses, search-engine tags and the website navbar, for every target: on phones and desktops these do nothing. -->
-		<PackageReference Include="AppMare.MauiWeb.Controls" Version="1.0.9" />
+		<PackageReference Include="AppMare.Mauneo.Controls" Version="1.1.0" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
 	</ItemGroup>
 
-	<!-- The website: plain net11.0 is an ASP.NET Core app that serves this MAUI app with MauiWeb. -->
+	<!-- The website: plain net11.0 is an ASP.NET Core app that serves this MAUI app with Mauneo. -->
 	<ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
-		<PackageReference Include="AppMare.MauiWeb" Version="1.0.9" />
-		<!-- Fonts, images and raw files next to the server, where MauiWeb serves them. -->
+		<PackageReference Include="AppMare.Mauneo" Version="1.1.0" />
+		<!-- Fonts, images and raw files next to the server, where Mauneo serves them. -->
 		<None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
 	</ItemGroup>
 
