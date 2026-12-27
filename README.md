@@ -28,7 +28,7 @@ Two commits; read the history to see each line.
    ```xml
    <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
      <FrameworkReference Include="Microsoft.AspNetCore.App" />
-     <PackageReference Include="AppMare.Mauneo" Version="1.1.0" />
+     <PackageReference Include="AppMare.Mauneo.Maui" Version="1.2.1" />
      <None Include="Resources\**" CopyToOutputDirectory="PreserveNewest" />
    </ItemGroup>
    <ItemGroup Condition="'$(TargetFramework)' != 'net11.0'">
@@ -50,7 +50,7 @@ Two commits; read the history to see each line.
 5. **Page addresses and a website navbar** (the "Step 3" commit): `AppMare.Mauneo.Controls` for every target, a `TabbedPage`
    that is a navbar on the web, `AddWebSection` for Home `/` and About `/about`, `Seo.Description` per page, and
    `TitleFormat` in `Web/Program.cs`. Shared code can use Mauneo's page addresses and `Seo` because the Controls
-   package builds for every MAUI platform; the website-only `AppMare.Mauneo` stays in the `net11.0` item group.
+   package builds for every MAUI platform; the website-only `AppMare.Mauneo.Maui` stays in the `net11.0` item group.
 
 ## One project or two?
 
