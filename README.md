@@ -1,7 +1,7 @@
 # Mauneo Starter, single project: one .NET MAUI project that is also a website
 
 The `dotnet new maui` app, where the project's `net11.0` target is a website served by
-[Mauneo](https://mauneo.appmare.com). The phone and desktop targets build exactly as before.
+[Mauneo](https://mauneo.com). The phone and desktop targets build exactly as before.
 
 | Desktop browser | Phone browser, after a tap |
 | --- | --- |
@@ -60,7 +60,7 @@ keys then stays out of the phone app, and the web project deploys on its own.
 
 ## Next
 
-- [Docs](https://mauneo.appmare.com/docs.html): page addresses, the website navbar, search engines, deploying.
+- [Docs](https://mauneo.com/docs.html): page addresses, the website navbar, search engines, deploying.
 - A live domain needs a license, from $249 a year. Open-source projects and students get one free.
 
 ## License
